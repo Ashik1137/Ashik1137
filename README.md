@@ -11,25 +11,12 @@ I'm a dedicated Computer Science Engineer with a strong foundation in algorithms
 **Languages:**
 - C/C++
 - Python
-- JavaScript/TypeScript
 - Java
 - SQL
-
-**Frontend:**
-- HTML/CSS
-- React
-- Vue.js
-
-**Backend:**
-- Node.js
-- Express
-- Django
-- REST APIs
 
 **Tools & Platforms:**
 - Git & GitHub
 - Linux/Unix
-- Docker
 - VS Code
 
 **Core Concepts:**
@@ -38,19 +25,7 @@ I'm a dedicated Computer Science Engineer with a strong foundation in algorithms
 - System Design
 - Database Management
 
-## 💼 Projects & Experience
 
-I've worked on various projects ranging from:
-- **Web Applications** - Full-stack development with modern frameworks
-- **System Programming** - Low-level code optimization and C/C++ development
-- **Algorithms** - Competitive programming and algorithm optimization
-- **Open Source** - Contributing to community projects
-
-## 📚 Currently Learning
-
-- Advanced system design patterns
-- Cloud architecture (AWS/Azure)
-- Machine Learning fundamentals
 
 ## 📊 GitHub Stats
 
@@ -58,9 +33,8 @@ I've worked on various projects ranging from:
 
 ## 📫 Get In Touch
 
-- **Email:** your.email@example.com
-- **LinkedIn:** [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- **Portfolio:** [Your Portfolio](https://yourportfolio.com)
+- **Email:** ashikml1137@gmail.com.com
+- 
 
 ---
 
