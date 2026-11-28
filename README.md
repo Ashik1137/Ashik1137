@@ -1,12 +1,12 @@
-# Hello, I'm a Computer Science Engineer 👨‍💻
+Hello, I'm a Computer Science Engineer 
 
 Welcome to my GitHub profile! I'm passionate about building scalable software solutions and solving complex computational problems.
 
-## About Me
+About Me
 
 I'm a dedicated Computer Science Engineer with a strong foundation in algorithms, data structures, and software development. I enjoy collaborating on projects that challenge me and contribute to meaningful solutions. My curiosity drives me to continuously learn new technologies and best practices in the field.
 
-## 🛠️ Skills & Technologies
+Skills & Technologies
 
 **Languages:**
 - C/C++
@@ -27,15 +27,6 @@ I'm a dedicated Computer Science Engineer with a strong foundation in algorithms
 
 
 
-## 📊 GitHub Stats
+ashikml1137@gmail.com
 
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
-
-## 📫 Get In Touch
-
-- **Email:** ashikml1137@gmail.com.com
-- 
-
----
-
-*Let's build something amazing together!* 🚀
+Let's build something amazing together!
